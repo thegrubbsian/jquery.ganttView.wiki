@@ -1,9 +1,10 @@
-Over the next month or so, we'll be looking through various forks that have resolved some of the outstanding issues (and implemented some cool new features). We'll be building a plan here to merge or otherwise integrate some of the great work that's been done over the last 3 years or so.
+Updated Jan 2016, I'll try and get some of this caught up in the next two weeks before my next semester starts. 
 
 ## Milestones ##
 The current notion of how the plugin will approach a version 1.0 release. Expect this to be updated as plans change. 
 
 ### v 0.8.9 ###
+Release projection: ~31 Jan, 2016
 Clean up / integrate easily resolved issues.
 Close out obvious redundant or obsolete issues.
 
