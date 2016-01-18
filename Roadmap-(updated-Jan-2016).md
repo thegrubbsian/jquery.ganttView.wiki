@@ -13,6 +13,9 @@ Work through more involved issues.
 Determine which pull requests make sense as part of the plugin (and which should remain user-custom pieces).
 Add initial documentation.
 
+Additional features: 
+* Optional onClick action for the background ganttview-grid-row-cell (From issue #47)
+
 ### v 0.9.1 ###
 Expand documentation.
 Expand examples, improve gh-pages branch site.
